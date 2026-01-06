@@ -1,0 +1,55 @@
+═══════════════════════════════════════════════════════════════════
+  AI CALCULATION ENGINE - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════════
+
+⭐ MAIN ENTRY POINT: ai_engine.py
+
+To run this application, execute:
+
+    python ai_engine.py
+
+═══════════════════════════════════════════════════════════════════
+  WHAT HAPPENS NEXT
+═══════════════════════════════════════════════════════════════════
+
+You'll see a main menu with 5 options:
+
+    1. Getting Started       - Learn how to use the tool
+    2. AI Calculator (CLI)   - Command-line matrix operations
+    3. GUI Tensor Editor     - Visual interface
+    4. AI/ML Quiz           - Test your knowledge
+    5. Exit                 - Close the application
+
+═══════════════════════════════════════════════════════════════════
+  QUICK SETUP
+═══════════════════════════════════════════════════════════════════
+
+First time setup:
+    1. Install dependencies:  pip install -r requirements.txt
+    2. Run the application:   python ai_engine.py
+
+═══════════════════════════════════════════════════════════════════
+  DOCUMENTATION
+═══════════════════════════════════════════════════════════════════
+
+For more details, see:
+    - README.md              - Main documentation
+    - docs/                  - Additional documentation
+
+═══════════════════════════════════════════════════════════════════
+  FEATURES
+═══════════════════════════════════════════════════════════════════
+
+✓ Linear Algebra Operations (add, subtract, multiply, transpose)
+✓ Activation Functions (ReLU, Sigmoid, Tanh, Softmax)
+✓ Loss Functions (MSE, MAE, Cross-Entropy)
+✓ Tensor Operations (normalize, standardize)
+✓ Data Import/Export (CSV, JSON, TXT)
+✓ Interactive CLI and GUI interfaces
+
+═══════════════════════════════════════════════════════════════════
+
+Have questions? Check the README.md or docs/ folder for detailed
+information about the project.
+
+Happy calculating! 🚀
